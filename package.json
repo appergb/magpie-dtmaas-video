@@ -1,0 +1,52 @@
+{
+  "name": "magpie-dtmaas-video",
+  "version": "0.1.0",
+  "description": "Magpie provider plugin: MiniMax H3 video generation on Ant Digital DTMaaS (maas.antdigital.com) through Magpie's OpenAI Videos API.",
+  "type": "module",
+  "main": "./index.mjs",
+  "exports": "./index.mjs",
+  "files": [
+    "index.mjs",
+    "README.md",
+    "AGENTS.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test.mjs",
+    "smoke": "node smoke-live.mjs"
+  },
+  "keywords": [
+    "magpie",
+    "magpie-plugin",
+    "opencode",
+    "opencode-plugin",
+    "dtmaas",
+    "antdigital",
+    "maas",
+    "minimax",
+    "minimax-h3",
+    "video",
+    "video-generation"
+  ],
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/appergb/magpie-dtmaas-video.git"
+  },
+  "homepage": "https://github.com/appergb/magpie-dtmaas-video#readme",
+  "bugs": {
+    "url": "https://github.com/appergb/magpie-dtmaas-video/issues"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "magpie": {
+    "name": "蚂蚁数科 DTMaaS 视频（MiniMax H3）",
+    "summary": {
+      "en": "MiniMax H3 video generation on Ant Digital DTMaaS (maas.antdigital.com): OpenAI Videos API via Magpie, with text/image-to-video.",
+      "zh": "蚂蚁数科 DTMaaS（maas.antdigital.com）上的 MiniMax H3 视频生成：经 Magpie 的 OpenAI Videos API 提供，支持文生视频与图生视频。"
+    },
+    "icon": "data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxZjJhNDQiLz48cmVjdCB4PSIxMCIgeT0iMTgiIHdpZHRoPSIzMCIgaGVpZ2h0PSIyOCIgcng9IjUiIGZpbGw9IiMzYjgyZjYiLz48cGF0aCBkPSJNMjYgMjUuNXYxM2wxMS02LjV6IiBmaWxsPSIjZmZmIi8+PHJlY3QgeD0iNDQiIHk9IjIwIiB3aWR0aD0iMTAiIGhlaWdodD0iNiIgcng9IjIiIGZpbGw9IiM2MGE1ZmEiLz48cmVjdCB4PSI0NCIgeT0iMzAiIHdpZHRoPSIxMCIgaGVpZ2h0PSI2IiByeD0iMiIgZmlsbD0iIzYwYTVmYSIvPjxyZWN0IHg9IjQ0IiB5PSI0MCIgd2lkdGg9IjEwIiBoZWlnaHQ9IjYiIHJ4PSIyIiBmaWxsPSIjNjBhNWZhIi8+PC9zdmc+",
+    "maxConcurrency": 4
+  }
+}
