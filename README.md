@@ -146,11 +146,11 @@ Resolutions, durations and ratios come from DTMaaS's public model metadata (`/ap
 |---|---|---|---|---|
 | `minimax-h3` | `768P` (default), `480P`, `2K` | 4–15 s, default 5 | `16:9` (default), `4:3`, `1:1`, `3:4`, `9:16`, `21:9` | Token Plan for Agent; text / first frame / first+last frame / reference images |
 | `minimax-h3-fast` | `768P` (default), `480P` | 4–15 s, default 5 | same | Token Plan for Agent; DTMaaS **requires** `style` (`style1`, `style2`, …) — the plugin sends `style1` unless you pass one |
-| `minimax-h3-lite` | `480P`, `768P` (default) | 4–15 s | same | pay-as-you-go; listed only if the key's model list has it |
+| `minimax-h3-lite` | `480P`, `768P` (default) | 4–15 s | same | pay-as-you-go: appears when the key's model list includes it; may need a pay-as-you-go balance |
 | `minimax-h3-max` | `480P`, `768P` (default) | 5–15 s | same | pay-as-you-go |
 | `minimax-h3-highspeed` | `480P`, `768P` (default) | 4–15 s | same | pay-as-you-go |
 
-The plugin asks DTMaaS for the key's model list (`GET /v1/models`, falling back to `/compatible-mode/v1/models`) and exposes **only** the MiniMax H3 video models that list contains — the H3 *image* models (`minimax-h3-image`, `minimax-h3-image-highspeed`) are not video models and are left out. Other DTMaaS video families (Wan, HappyHorse, Kling, …) use DashScope-style APIs and are out of scope.
+The plugin asks DTMaaS for the key's model list (`GET /v1/models`, falling back to `/compatible-mode/v1/models`) and exposes **only** the MiniMax H3 video models that list contains — the H3 *image* models (`minimax-h3-image`, `minimax-h3-image-highspeed`) are not video models and are left out. A Token Plan for Agent key's list includes all five, so all five are shown; `minimax-h3-lite`, `-max` and `-highspeed` are pay-as-you-go models on DTMaaS's price list and a Token Plan alone may not cover them. Other DTMaaS video families (Wan, HappyHorse, Kling, …) use DashScope-style APIs and are out of scope.
 
 ### Request fields
 
