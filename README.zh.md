@@ -77,7 +77,7 @@ Agent 侧：Magpie 内置的 **Magpie Image** MCP 提供 `generate_image` / `gen
 | `minimax-h3-fast` | `768P`（默认）、`480P` | 4–15 秒，默认 5 | 同上 | Token Plan for Agent；DTMaaS **要求** `style`（`style1`、`style2`…），不传时插件默认发 `style1` |
 | `minimax-h3-lite` / `-max` / `-highspeed` | 480P / 768P | 4–15 秒（max 为 5–15） | 同上 | 按量付费：Key 的模型列表里有就会显示，但可能还需要按量付费余额 |
 
-插件会向 DTMaaS 拉取该 Key 的模型列表（`GET /v1/models`，失败回退 `/compatible-mode/v1/models`），**只**暴露其中的 MiniMax H3 视频模型；H3 图像模型（`minimax-h3-image*`）不在其列。Token Plan for Agent 的 Key 能看到全部 5 个，所以 5 个都会显示；其中 `minimax-h3-lite`、`-max`、`-highspeed` 在 DTMaaS 价目表上属于按量付费模型，仅靠 Token Plan 可能无法调用。Wan / HappyHorse / Kling 等其他 DTMaaS 视频族用的是 DashScope 风格接口，不在本插件范围内。
+插件会向 DTMaaS 拉取该 Key 的模型列表（`GET /v1/models`，失败回退 `/compatible-mode/v1/models`），**只**暴露其中的 MiniMax H3 视频模型；H3 图像模型（`minimax-h3-image*`）不在其列。Token Plan for Agent 的 Key 当前列出 `minimax-h3` 和 `minimax-h3-fast` 两个；`minimax-h3-lite`、`-max`、`-highspeed` 在 DTMaaS 价目表上属于按量付费模型，Key 的列表里有才会显示。列表是实时读取的，DTMaaS 给这个 Key 开放哪些，Magpie 里就出现哪些。Wan / HappyHorse / Kling 等其他 DTMaaS 视频族用的是 DashScope 风格接口，不在本插件范围内。
 
 请求字段：
 
