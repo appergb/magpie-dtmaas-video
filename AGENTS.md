@@ -46,7 +46,7 @@ Magpie loads plugins in a Bun host (`internal/plugin/host.js`). A plugin default
 7. Content: return the bytes once complete; Magpie's `remoteVideoContent` passes `content-type` and the body through. Answering `409` before completion is what Magpie's own status→content flow expects.
 8. Upstream failures: return a non-2xx status with an `{error: {message, type}}` body — Magpie shows the message. (Magpie's `sendWith` formats non-2xx as `<host>: <status> <text>: <message>`.)
 
-Reference: `internal/gateway/video.go` (`customVideomakersOf`, `filmsOpenAI`, `remoteVideoBody`, `customVideoID`, `videosCreate`, `videosGet`, `videosContent`, `remoteVideoContent`), `internal/gateway/video_plugin_test.go` (`TestPluginMakesVideos`), `docs/subsystems/provider-plugins.md` (the "A plugin's model that says it gives video…" paragraph). Plugin video support landed 2026-10-29 (commit `f11bf27c`); the user's Magpie v0.1.6929 includes it.
+Reference: `internal/gateway/video.go` (`customVideomakersOf`, `filmsOpenAI`, `remoteVideoBody`, `customVideoID`, `videosCreate`, `videosGet`, `videosContent`, `remoteVideoContent`), `internal/gateway/video_plugin_test.go` (`TestPluginMakesVideos`), `docs/subsystems/provider-plugins.md` (the "A plugin's model that says it gives video…" paragraph). Plugin video support landed 2026-10-29 (commit `f11bf27c`); it was verified on Magpie v0.1.6929.
 
 The local `fetch` must also pass through anything that is not `/videos…` untouched (the provider's `api` is `https://maas-api.antdigital.com/v1`, and Magpie may route chat calls there).
 
